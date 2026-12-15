@@ -1,7 +1,16 @@
-An AI-assisted, gamified learning platform
+<img width="1917" height="1017" alt="image" src="https://github.com/user-attachments/assets/bc7f2db1-f97e-4192-a435-c0466e42f14f" />An AI-assisted, gamified learning platform
 Learn • Practice • Create • Compete
 A learning environment designed to bring study resources, practice activities, and AI-assisted learning experiences together.
-
+<img width="1917" height="1078" alt="Screenshot 2026-12-15 161628" src="https://github.com/user-attachments/assets/842c7901-2886-4daf-bcc8-5653be4636db" />
+<img width="1917" height="1078" alt="Screenshot 2026-12-15 161648" src="https://github.com/user-attachments/assets/69285d1b-6896-425c-b2cf-6945b16067e4" />
+<img width="1917" height="1078" alt="Screenshot 2026-12-15 161704" src="https://github.com/user-attachments/assets/dcfa730b-5437-485b-b2a1-a9938c4779fb" />
+<img width="1911" height="1078" alt="Screenshot 2026-12-15 161746" src="https://github.com/user-attachments/assets/7afdc3ef-bdb2-492e-b0d3-51dd5db1931d" />
+<img width="1917" height="1078" alt="Screenshot 2026-12-15 161800" src="https://github.com/user-attachments/assets/f909b091-2111-4a9b-9acd-c85d8fa03084" />
+<img width="1917" height="1078" alt="Screenshot 2026-12-15 161816" src="https://github.com/user-attachments/assets/00226483-7b12-49eb-a333-e156585a2775" />
+<img width="1917" height="937" alt="Screenshot 2026-12-15 161840" src="https://github.com/user-attachments/assets/d355f965-fba3-4719-b1a8-b5b3421effa6" />
+<img width="1917" height="971" alt="Screenshot 2026-12-15 161900" src="https://github.com/user-attachments/assets/d3e7be20-de87-4413-8feb-f07e1620abcd" />
+<img width="1917" height="1023" alt="Screenshot 2026-12-15 161920" src="https://github.com/user-attachments/assets/b5c51780-e626-42b4-bc38-c9774d682af3" />
+<img width="1917" height="1017" alt="Screenshot 2026-12-15 161958" src="https://github.com/user-attachments/assets/170ea474-7769-4b88-b734-d2dfb4fa41a4" />
 Repository
 </div>Table of contents
 - About the project
@@ -55,7 +64,8 @@ docs/
     ├── learning-page.png
     └── activity-page.png
 Example once screenshots have been added:
-![Eduana dashboard](docs/screenshots/dashboard.png)
+<img width="1917" height="1078" alt="Screenshot 2026-12-15 161628" src="https://github.com/user-attachments/assets/70eced68-9360-4121-8875-b59d5fa0d453" />
+
 Technology stack
 Layer	Technology	Responsibility
 Frontend	React 19	Component-based user interface

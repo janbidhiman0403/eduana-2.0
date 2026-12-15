@@ -1,0 +1,6 @@
+{
+  "name": "EduAna",
+  "description": "Personalized learning workspace for students and educators with structured study libraries, level-matched quizzes, progress tracking, and curriculum management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

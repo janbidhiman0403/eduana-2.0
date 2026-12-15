@@ -1,0 +1,14 @@
+docs/
+├── 01_Project_Overview/
+├── 02_Requirements/
+├── 03_Architecture/
+├── 04_UML/
+│   ├── Use_Case_Diagram.md
+│   ├── Class_Diagram.md
+│   ├── Sequence_Diagram.md
+│   └── Activity_Diagram.md
+├── 05_Database/
+│   └── Entity_Relationship_Diagram.md
+├── 06_API/
+├── 07_Testing/
+└── 08_Deployment/

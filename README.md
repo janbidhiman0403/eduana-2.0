@@ -1,4 +1,4 @@
-<img width="1917" height="1017" alt="image" src="https://github.com/user-attachments/assets/bc7f2db1-f97e-4192-a435-c0466e42f14f" />An AI-assisted, gamified learning platform
+An AI-assisted, gamified learning platform
 Learn • Practice • Create • Compete
 A learning environment designed to bring study resources, practice activities, and AI-assisted learning experiences together.
 <img width="1917" height="1078" alt="Screenshot 2026-12-15 161628" src="https://github.com/user-attachments/assets/842c7901-2886-4daf-bcc8-5653be4636db" />
